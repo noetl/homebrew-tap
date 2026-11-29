@@ -1,8 +1,8 @@
 class Noetl < Formula
   desc "NoETL workflow automation CLI - Execute playbooks locally or orchestrate distributed pipelines"
   homepage "https://noetl.io"
-  url "https://github.com/noetl/cli/archive/refs/tags/v6.4.2.tar.gz"
-  sha256 "88591095f14d9f1d38d756cb568046f343491c122c984f9e91ce802272ea082d"
+  url "https://github.com/noetl/cli/archive/refs/tags/v6.4.3.tar.gz"
+  sha256 "6f8cc46f8654450f41afd8548b6cd5356f0eac7b01d1e1c99bd33d2cd8b85e37"
   license "MIT"
   head "https://github.com/noetl/cli.git", branch: "main"
   depends_on "rust" => :build
